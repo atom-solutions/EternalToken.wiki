@@ -1,6 +1,5 @@
 # API Index
 Api's server address: https://api.atom-solutions.net/, method GET.
-Each request should have a mandatory apiKey parameter.
 
 ## Methods
 
@@ -49,7 +48,7 @@ Each request should have a mandatory apiKey parameter.
 
 Request:
 
-    /getTokenInfo/0xff71cb760666ab06aa73f34995b42dd4b85ea07b?apiKey=freekey
+    /getTokenInfo/0xff71cb760666ab06aa73f34995b42dd4b85ea07b
 Response:
 
     {
@@ -210,7 +209,7 @@ Request:
 
 Show last MKR token transfers for address 0x1f5006dff7e123d550abc8a4c46792518401fcaf:
 
-    /getAddressHistory/0x1f5006dff7e123d550abc8a4c46792518401fcaf?apiKey=freekey&token=0xc66ea802717bfb9833400264dd12c2bceaa34a6d&type=transfer
+    /getAddressHistory/0x1f5006dff7e123d550abc8a4c46792518401fcaf
 ***
 
 ### Get address transactions
@@ -236,7 +235,7 @@ Returns list of address transactions.
     ]
 **Examples**
 
-    /getAddressTransactions/0xb297cacf0f91c86dd9d2fb47c6d12783121ab780?apiKey=freekey
+    /getAddressTransactions/0xb297cacf0f91c86dd9d2fb47c6d12783121ab780
 ***
 
 ### Error response
