@@ -1,5 +1,5 @@
 # API Index
-Api's server address: https://api.atom-solutions.net/, method GET.
+Api's server address: http://api.atom-solutions.net:8080/, method GET.
 
 ## Methods
 
