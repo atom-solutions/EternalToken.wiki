@@ -160,7 +160,7 @@ Request:
 
 **Request**
 
-    /getTokenHistory/[address]
+    /getTokenHistory
 
 **Response**
 
