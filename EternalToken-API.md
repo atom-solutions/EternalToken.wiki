@@ -20,7 +20,7 @@ Api's server address: http://api.atom-solutions.net:8080/, method GET.
 
 **Request**
 
-    /getTokenInfo/{address}
+    /getTokenInfo/
 
 **Response**
 
@@ -48,12 +48,12 @@ Api's server address: http://api.atom-solutions.net:8080/, method GET.
 
 Request:
 
-    /getTokenInfo/0xff71cb760666ab06aa73f34995b42dd4b85ea07b
+    /getTokenInfo/
 Response:
 
     {
-        address:        "0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5",
-        totalSupply:    "11000000000000000000000000",
+        address:        "0x054c64741dbafdc19784505494029823d89c3b13",
+        totalSupply:    "20000000000000000",
         name:           "ETERNAL TOKEN",
         symbol:         "XET",
         decimals:       "8",
@@ -109,7 +109,7 @@ Response:
 
 Request:
 
-    /getAddressInfo/0xff71cb760666ab06aa73f34995b42dd4b85ea07b
+    /getAddressInfo/0x5eca044b580a86e7ab4b2076330978d6d125a270
 
 ***
 
@@ -153,7 +153,7 @@ Request:
 
 Request:
 
-    /getTxInfo/0x6aa670c983425eba23314459c48ae89b3b8d0e1089397c56400ce2da5ece9d26
+    /getTxInfo/0xd332f74d7d7023c0487edbf884095f7d21cf5be416fa4917f64eadcc4418e3b0
 ***
 
 ### Get last token operations
@@ -207,9 +207,9 @@ Request:
     }
 **Examples**
 
-Show last MKR token transfers for address 0x1f5006dff7e123d550abc8a4c46792518401fcaf:
+Show last MKR token transfers for address 0x5eca044b580a86e7ab4b2076330978d6d125a270:
 
-    /getAddressHistory/0x1f5006dff7e123d550abc8a4c46792518401fcaf
+    /getAddressHistory/0x5eca044b580a86e7ab4b2076330978d6d125a270
 ***
 
 ### Get address transactions
@@ -235,7 +235,7 @@ Returns list of address transactions.
     ]
 **Examples**
 
-    /getAddressTransactions/0xb297cacf0f91c86dd9d2fb47c6d12783121ab780
+    /getAddressTransactions/0x5eca044b580a86e7ab4b2076330978d6d125a270
 ***
 
 ### Error response
